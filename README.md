@@ -1,4 +1,7 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<a href="" target="_blank">
+      <img src="public/images/Dr Maya visuals banner.png" alt="Project Banner">
+    </a>
+
 
 ## Getting Started
 
